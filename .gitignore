@@ -1,0 +1,17 @@
+# Log files
+logs/
+*.log
+
+# Maven Build Artifacts
+target/
+.mvn/wrapper/maven-wrapper.properties
+
+# IDE Configuration Files
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Operating System Files
+.DS_Store
+Thumbs.dbgit add .
